@@ -1,0 +1,12 @@
+Benchmark placeholder.
+
+Run the full benchmark after implementing the CLI and processing the real input file:
+
+/usr/bin/time -v ./aggregator --input ad_data.csv --output results/
+
+Record:
+- Elapsed wall clock time
+- Maximum resident set size
+- Rows processed
+- Rows skipped
+- Unique campaigns
