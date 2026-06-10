@@ -15,7 +15,7 @@ campaign_id,date,impressions,clicks,spend,conversions
 
 The large production input file is intentionally not committed. Use `data/sample.csv` for a small local check.
 
-## Setup
+## Setup instructions
 
 ```bash
 go mod download
@@ -27,7 +27,7 @@ Build the CLI:
 go build -o aggregator ./cmd/aggregator
 ```
 
-## Run
+## How to run
 
 Run with Go:
 
@@ -150,6 +150,27 @@ Memory: O(C)
 ```
 
 Where `N` is the number of CSV rows and `C` is the number of unique campaigns.
+
+## Libraries used
+```
+  "encoding/csv"
+    "errors"
+    "fmt"
+    "io"
+    "os"
+    "path/filepath"
+    "runtime"
+    "sort"
+    "strconv"
+    "strings"
+    "time"
+```
+## Processing time for the 1GB file
+`9.271174882s`
+## Memory usage: 
+`2180376 bytes`
+## Output directory: 
+`results/`
 
 ## AI Usage
 
